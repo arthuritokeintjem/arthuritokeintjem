@@ -71,16 +71,6 @@ I’m **Arthurito Keintjem**, an **Informatics Engineering fresh graduate** from
 
 ---
 
-## 📊 GitHub Stats
-
-![Arthurito's GitHub Stats](https://github-readme-stats.vercel.app/api?username=arthuritokeintjem\&show_icons=true\&count_private=true\&theme=tokyonight)
-
-![GitHub Streak](https://streak-stats.demolab.com?user=arthuritokeintjem\&theme=tokyonight)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=arthuritokeintjem\&layout=compact\&theme=tokyonight)
-
----
-
 ## 📫 Get in Touch
 
 * 📧 Email: [keintjemarthurito@gmail.com](mailto:keintjemarthurito@gmail.com)
